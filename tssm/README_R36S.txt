@@ -5,13 +5,21 @@
 Versao visual completa (SDL2 + KMSDRM + OpenGL ES 3 + audio
 + controle) de WR3CKINGBALL/tssm-recomp para R36S (ArkOS).
 
-1. COMO INSTALAR NO R36S
-------------------------
+1. COMO INSTALAR NO R36S / muOS / PORTMASTER
+-------------------------------------------
 Copie o arquivo .sh e a pasta tssm de SpongeBob\ports\ para
-a pasta ports/ do cartao SD do seu R36S (ex.: EASYROMS/ports/):
+o seu cartao SD:
 
-  ports/
-    The SpongeBob SquarePants Movie.sh
+  - ArkOS / R36S / ROCKNIX: ambos na pasta `ports/` (`EASYROMS/ports/`):
+      ports/The SpongeBob SquarePants Movie.sh
+      ports/tssm/
+  - muOS (RG 40XX-H, etc.): o script `.sh` vai em `ROMS/Ports/` e a
+    pasta `tssm/` vai em `ports/tssm/` (na raiz do SD1/SD2, ou no mesmo
+    diretorio caso preferir):
+      ROMS/Ports/The SpongeBob SquarePants Movie.sh
+      ports/tssm/
+
+  Estrutura da pasta `tssm/`:
     tssm/
       tssm
       gamedata/
